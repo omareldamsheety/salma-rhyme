@@ -1,0 +1,12 @@
+{
+  "name": "salma-rhyme",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "build": "node scripts/build-offline.mjs",
+    "check:offline": "node scripts/build-offline.mjs --check"
+  }
+}
